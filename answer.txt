@@ -1,1 +1,2 @@
-sample
+git config --global user.name "rachelthaole"
+git config --global user.email "thaobim@gmail.com"
